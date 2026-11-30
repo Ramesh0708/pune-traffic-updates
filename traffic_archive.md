@@ -7650,3 +7650,14 @@ SB Road experiences high traffic due to commercial activity.
 🗺️ Live Map: [Baner Traffic Map](https://www.google.com/maps/@18.5590,73.7799,15z/data=!5m1!1e1)
 
 Deccan area traffic peaks during evening leisure hours.
+
+### 2026-11-30 03:56:44
+🚦 Pune Traffic Updates • 30 Nov 2026 • 03:56 AM
+
+• 🔴 [Traffic restrictions and diversions in place in Alandi from Dec 1 to 8 - The Times of India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbW85OG4yRUxCYmctMlMtWFFVZlI3VkJEMWc1YV9qMG95OEZaajVDTXJOQmxHeWNCUFlyTmhzTVdZX1Fvdk1nRkR0cVd1NS1sOFg4anpjR1BUZEthcDZCQWJUX0lRR2VWTkh2dWlkTXJrR2JlZHppNEtpQTZ5b3hyeTM3cTlDUDhTSlM3d3NrNGxfZDdJaEV1UHBfZG5pWDh1YzlLQ25XMGRSV25mREpwejFQWW12UHdHRDJiblc3U2NTQnpFWXFvMC1hTXgwcXNpY1NaZ19jOURPUdIB3wFBVV95cUxPWjFRanNiN1d4bHRaLTE2QXdySmxpUG5sRGhPc1ByQ0RZaVBua3dva0RUdVFjamNYckw3Q0ZVQWV4TEdrVWMtX1dfZEhPX3dZQ2MweGkyQnV1aE53LXRTY3htUXF3VzJsUThYSExjYnhFeDg3UzFXckJBS25JSWpyM0g3cUlqV2lWdzBXVEVsNWUzVTJSVXlDTGJOd01uMWNaVDRtWG5yb0R6QS1BalpCeGZUUl9CVDhGMlIxbTJBXzN1YUtEZFZESGhRUEVMTWhmT19lcVlHYWJLOUJRR3lJ?oc=5)
+
+🔍 Summary: No major bottlenecks this hour.
+
+🗺️ Live Map: [Baner Traffic Map](https://www.google.com/maps/@18.5590,73.7799,15z/data=!5m1!1e1)
+
+Pune traffic is heavily influenced by IT park shift timings.
