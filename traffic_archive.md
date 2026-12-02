@@ -7661,3 +7661,20 @@ Deccan area traffic peaks during evening leisure hours.
 🗺️ Live Map: [Baner Traffic Map](https://www.google.com/maps/@18.5590,73.7799,15z/data=!5m1!1e1)
 
 Pune traffic is heavily influenced by IT park shift timings.
+
+### 2026-12-02 03:58:26
+🚦 Pune Traffic Updates • 02 Dec 2026 • 03:58 AM
+
+• 🟢 [Maharashtra traffic police amnesty scheme cuts e-challan fines - urbanacres.in](https://news.google.com/rss/articles/CBMiekFVX3lxTE16MVpBRE1KWEFNTVRNNUlxVUFTNnVnaFRKXzljSlEtbUIyNjB1N2JxSXNlMmI5RTEzUTdPWDVhcDJhOUJsek81YlRSNlRuNThlS0NHaUIxYnNLRlh6eXhiZ2psOWIwLU5OcU43TGJ3VGtUbWpieGFGQXpn?oc=5)
+• 🟡 [Pune mayor seeks special meeting with police chief to tackle traffic congestion | Hindustan Times - Hindustan Times](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeHVmRkJBcjZXdTlfbzNwcXBSWklRNkc4bUpHVUVxMmhuU1U3eXpCdXJHS2wzMU5mTmhTRGZNbFlYcDVoZ205SHVVTmU3ZDhtY3RQdVdOMU1LT0NaTXBpWkd6SkFtNldiYVBXamhKTDk1aWoyZDN6RndnQVFoQ21wcU9xdUFCY3RhZVExY09wWmpYVzhsTVVXVTlUXzJ0VGlEdThscHBSbGVoLVM0Vmd3QThuOHVVeUJKSlo3clFkQ3FpalhJRFo5cVBCN1Fza09hZ1IyUGlnaVpZMUVaR2ZiV3VB0gHnAUFVX3lxTE5SZlV5dWg0NTdMYk1Na1ZpdV96bjJvb29aTEZEaWUtVS1IZjVzMG9KZTVxNDNBc1dOU1lDUlA5MVJfb3p1bE5DNzE0OXZzbEZwNGluT0V6Rm5UNDNYMlUxQlpvZnBwYUpQQ1hFMFVPMmNUaXAxNjJUZ1pjalU5RkUwY2NRdU12STBFX2JzQ1RwMW1aUlRlX0lja2xqSUx3MmpZdFd0elpYZDJ0bzZHb29ybEUzcmZXampmV3RCQllwdjFZMzJmbDY4QUFoZTZVblY4dzU5T0NNTFBub241SEJ5N3VOeVRmdw?oc=5)
+• 🔴 [Lonavala-Tiger Point road closed till Jan 10 for Pune Grand Tour 2027 - Mid-Day](https://news.google.com/rss/articles/CBMihwJBVV95cUxQUGJNdkhfSXhPNTIyVF9aTnpwWDhRMmJKd0pib2FHWlpOS21hMHc2d2tXWUNWcFlCTVFrX1MyVHMySW9FNjBHVDF5VFRnNXNLVFUwNW12RFYycHJmaHVSRV9OU0NZWTBvREJSWDBoN2l1YnozMjlxNmprY3FfdXU5MTNQanFvV1pZVjZqRFNPMC16QXhJSDNhVTJ4YnRKQ3d5QV84TEpGajdfRFg0V3dNSVNncUNaU0xBUkloX1V0bHdvTC1BLUZ2aS1fQVFUWFBRWHhtc1FWSElJLU1ESjRCX3ZRbDlxM25fYnozYXBMZl9uZmxVYU0xZDNLNVVfT3VVV2dEM3dRUQ?oc=5)
+• 🔴 [Lonavala-Tiger Point road closed till January 10 for Pune Grand Tour 2027; weekend, Christmas relief for tourists - Mid-Day](https://news.google.com/rss/articles/CBMimAJBVV95cUxPM1pyUTE0MEEtanJYNnZ0dmFkQjNNTWdrTmQ3TVhjejhHTjBPVjJjVHlhRU5VUDdxVGZPQWt0N0poVzRKNHNNY0VaZHo1NlVaVW5KQmxkeWZ3STJ1Ym54dEdoWUZaMmpqWHBHRUh6RW1xY2xHdGJ5Rk9GMmNYSlk0OEs5OWYxNU9yNjc4UXQ5bGtwdEM2eTd4Z0JXaWJhbkVxNEk4S3ZWTzVEM2t4dHV0cU5aSTR2Y2IxTU15NXV1SEFIT3R0ZEx6OXMzR3pRSjZmOGhXTnVHdFVBTmtLc2Q0RXVITDBKc3NKcURHbGVjdWNQeFZ4WTd2TnducFZPSEVTaWIwUVluZnpseUR2QTFkaGI5aEhEOVQ3?oc=5)
+• 🟢 [Maharashtra’s Challan Scheme Offers Pune Motorists 20% Off Eligible Fines - NYOOOZ](https://news.google.com/rss/articles/CBMimgFBVV95cUxNQkdueTN2Ulp4bTRDVERMQ05faEZmc3ZEendBUTQySndoQ2tDdzNMaFdydDlqN2JPQXVUR1lybjY2cEY4WW1Dc1BjLXg0X1FlR0tWREczSEdYeDlrb1BaN1pVcXRoU1ZUcmM5QmlKRkVuY210dkhaZEdlcTZhWDd0cWJtSU9NVEZwSjJjUDY3R3hFMnBLTVlQSWFn?oc=5)
+
+...and 4 more updates. Stay tuned!
+
+🔍 Summary: No major bottlenecks this hour.
+
+🗺️ Live Map: [Baner Traffic Map](https://www.google.com/maps/@18.5590,73.7799,15z/data=!5m1!1e1)
+
+Baner Road traffic increases sharply during evening office return hours.
