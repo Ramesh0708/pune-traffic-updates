@@ -7756,3 +7756,14 @@ Signal synchronization issues often contribute to delays at major junctions.
 🗺️ Live Map: [Baner Traffic Map](https://www.google.com/maps/@18.5590,73.7799,15z/data=!5m1!1e1)
 
 Two-wheelers dominate Pune traffic, especially during peak hours.
+
+### 2026-12-16 15:48:17
+🚦 Pune Traffic Updates • 16 Dec 2026 • 03:48 PM
+
+• 🔴 [Pune–Solapur Highway Traffic Diversions Announced Amid Roadwork; Check Alternative Routes - Pune Mirror](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY1Y1UTFxRVdXdm5GLU9qMk1OMUdJYWtrME9ZY09BQUpIN3k3TGtHaDBsQlNjMUw5Z21FMVo0cXc0ME51aHJSQjQ1X2xEVm1XQkJTd1ZaQm02R1FWMEVnZ1hkTUpvMHNNVk5pMVVaQi1yOHhLQTRUSHRLYnpLZ1ctQ3dabzlUdm00YUpEdE5TbzRvUXJ3Mnp5aEQ0UDZWd0V6T1hsczJoZjM?oc=5)
+
+🔍 Summary: Roadwork/metro construction slowing traffic.
+
+🗺️ Live Map: [Baner Traffic Map](https://www.google.com/maps/@18.5590,73.7799,15z/data=!5m1!1e1)
+
+Two-wheelers dominate Pune traffic, especially during peak hours.
