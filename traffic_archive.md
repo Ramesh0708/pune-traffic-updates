@@ -7767,3 +7767,14 @@ Two-wheelers dominate Pune traffic, especially during peak hours.
 🗺️ Live Map: [Baner Traffic Map](https://www.google.com/maps/@18.5590,73.7799,15z/data=!5m1!1e1)
 
 Two-wheelers dominate Pune traffic, especially during peak hours.
+
+### 2026-12-18 07:46:04
+🚦 Pune Traffic Updates • 18 Dec 2026 • 07:46 AM
+
+• 🟢 [Building Pune: 31.5-km elevated corridor planned from Hadapsar to Yavat to ease traffic - The Indian Express](https://news.google.com/rss/articles/CBMivgFBVV95cUxQZldCUWlpT21kb01SMUpTY2hLZzQ3YWdxUlI3NlZCRGV4LVBtSHdhMDJ3SmN2ZEtxaHUwNExhZ2w4bk4xTHZaNllrSWx4a1h2RWxJc21wVWNYaWtsT0J4NTNTcUlrOVhMRnVUbElZWkg3TkJxaUFubmd5X3l4c21ITHhKbnpjT2hmVlkwUjhyclBlZEtqSkRJRUtZMHpURWRUOGlMb09kTTg0VkZ5Tzg3WnBCQ2FxNmt3aWVhUEJR0gHEAUFVX3lxTE1lUTY0bjFNM2ZmQklPTlFpc3p2V0hCQ016SkVsMlFrbXdqb01OTmJkamtEUVdSUkZyV2hnUjEwU0RzTjFwT0YzeEpjQ3Rzc2VGQWMyZ0M0aVZFMWowZTA4cEx5UU1RN3hSTDRhZjNnUFBUNzJYcGQ5dzl0Uk9lZjk2SEFKSTNwU2hTTFo3UDFQUGNOM004YVNFekdYcVZTOU05YzRXZ2dTMmxCakN5czE5VUJQSGplallzTlNqRmtDWnQ2VUQ?oc=5)
+
+🔍 Summary: No major bottlenecks this hour.
+
+🗺️ Live Map: [Baner Traffic Map](https://www.google.com/maps/@18.5590,73.7799,15z/data=!5m1!1e1)
+
+Unauthorized parking is a leading cause of traffic slowdowns.
