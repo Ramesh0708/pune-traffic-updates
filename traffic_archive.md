@@ -7791,3 +7791,14 @@ Unauthorized parking is a leading cause of traffic slowdowns.
 🗺️ Live Map: [Baner Traffic Map](https://www.google.com/maps/@18.5590,73.7799,15z/data=!5m1!1e1)
 
 Pune’s ring road project aims to reduce city congestion in future.
+
+### 2026-12-20 07:37:47
+🚦 Pune Traffic Updates • 20 Dec 2026 • 07:37 AM
+
+• 🟢 [Datta Jayanti events bring timed closure to part of Pune’s Shivaji Road - NYOOOZ](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMWRIRnY4ZjY4Yng4UFc5VzFZSTJ4bXlkNDlWR3dNdDBqaVpwZHJROEpSMDNhNVMxTE9RTHg2Nll1Q2NRdWw5VmdrZTdRQ2lpaGNtOVRSOEFTbmNoYWttSnFBVTlKUk9zYTRnMjFWWTJUUkYwQ0dZRzUwUG9qTzBsd0hNT3R3eUR3Vms1Mklhc3VWMFVjd3VpMVdybzQ?oc=5)
+
+🔍 Summary: No major bottlenecks this hour.
+
+🗺️ Live Map: [Baner Traffic Map](https://www.google.com/maps/@18.5590,73.7799,15z/data=!5m1!1e1)
+
+Swargate remains one of Pune’s busiest and most complex junctions.
