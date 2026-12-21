@@ -7802,3 +7802,14 @@ Pune’s ring road project aims to reduce city congestion in future.
 🗺️ Live Map: [Baner Traffic Map](https://www.google.com/maps/@18.5590,73.7799,15z/data=!5m1!1e1)
 
 Swargate remains one of Pune’s busiest and most complex junctions.
+
+### 2026-12-21 04:06:15
+🚦 Pune Traffic Updates • 21 Dec 2026 • 04:06 AM
+
+• 🟢 [Maharashtra transporters accuse Pune traffic police of forcing on-the-spot e-challan payments - The Times of India](https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdVR4Wk53YkRpd1JoQTB5RkJPT19OSW83Wmx2blZ3TXd2aEN0RTM2a2hFdF9jZU9wUnBxZkx5V1JOSFhlVUVBeE41SzA0UXU3NHJ0RU9HWkt4cFZPd0x6X1QtSndPa1RDVzJoNzVNX0FvTnRsVUFkQWtSSjRFcDZOZFF3Y3dZejgxWWNBSk9uNThwSElNVFY2aDFvXzV6cGM3RC1XeXlCX1cyRTc0c2FxNDh0MFZOYWc2TXhoeGFTTDJuZ0I0Y3Z6b1RnMVNzVlI1cE90Q0xHaEY4QmhGX0ZfRlppNG51ZG10WERSQXo3dzA4TGtQbHBoQdIB_gFBVV95cUxPcVBYMnB2TnZWMWVGaFN6UGNQUU5qTnJzQ3FocDFad3ZoTWN2RzkyVWpEN2h1RTU4M09UWlZhT09MZzlFTWNVb1hSZlk3TVFPTG1iaU5kbWtQTVNtcHU1WGpWM1BGbml0YTRsWV91amZDVmNfZ2o0SEZRWWd2Zm83Qm5Na212S2NnTVV4T2JzanFOVFBhb2dBb3ZBWHFrTm4walU3cFJ0LU5hR2N4VTY0R0E2c2tXVExnYmpvekIzMkRYeXlZckVMdk11Zkl5STFZWGViUklDSkpXS0dyT0JXWUxOMnJPMTYxbXI3REhuQXkxbnhXeDFpYjJOdzBaUQ?oc=5)
+
+🔍 Summary: No major bottlenecks this hour.
+
+🗺️ Live Map: [Baner Traffic Map](https://www.google.com/maps/@18.5590,73.7799,15z/data=!5m1!1e1)
+
+Karve Road sees consistent traffic pressure throughout the day.
