@@ -7824,3 +7824,15 @@ Karve Road sees consistent traffic pressure throughout the day.
 🗺️ Live Map: [Baner Traffic Map](https://www.google.com/maps/@18.5590,73.7799,15z/data=!5m1!1e1)
 
 Pashan-Sus Road traffic has increased due to rapid urbanization.
+
+### 2026-12-25 11:56:43
+🚦 Pune Traffic Updates • 25 Dec 2026 • 11:56 AM
+
+• 🔴 [Police diversion eases holiday traffic near Khambatki Ghat — Pune - NYOOOZ](https://news.google.com/rss/articles/CBMingFBVV95cUxOeVJIV0FVcTEwVzVneUtKTllGZ2U2UWVLV1duc1NSeGhVeWhObm9oX0VqZlRCeW5ya2hyQV9TZWMzanhNbW1SOXVwUmdMYks1VzlQNGUtdUJzZUZoOUNJa2dsdWJ1dF9GbWZrMzBBeWQyamVnbk9uT3VZdERkbDVQcHRCY1NXQndsay1LLUEyQm5kdHZrS2dRcnZGQlkxdw?oc=5)
+• 🟢 [Tree fall on Pune’s Shankarsheth Road injures two and damages three vehicles - NYOOOZ](https://news.google.com/rss/articles/CBMioAFBVV95cUxOS2ZVeEhGaGJDd2Vhc0hfRFdSUkg1bXRsMWcyeEZMTWVDU0k4V3dLRGo3MmUyUllSbXRCR1dtSWZoandiUnlTRHA0SDBuVHJBMnBKa2V3VDNucnpBeVhIc2dWMDNNS2dCOUx0cWFJdEJZT184Z0pKNGY1WWNqTjJCcnlkRjFZcHFyWFVRN0NLRHRxUkFfeTY2dWNSRFhmYXN6?oc=5)
+
+🔍 Summary: No major bottlenecks this hour.
+
+🗺️ Live Map: [Baner Traffic Map](https://www.google.com/maps/@18.5590,73.7799,15z/data=!5m1!1e1)
+
+Balewadi Stadium events significantly impact nearby traffic flow.
