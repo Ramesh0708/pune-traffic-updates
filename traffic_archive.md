@@ -7858,3 +7858,16 @@ Metro Phase 1 aims to ease congestion on key city corridors.
 🗺️ Live Map: [Baner Traffic Map](https://www.google.com/maps/@18.5590,73.7799,15z/data=!5m1!1e1)
 
 Metro Phase 1 aims to ease congestion on key city corridors.
+
+### 2026-12-28 07:44:30
+🚦 Pune Traffic Updates • 28 Dec 2026 • 07:44 AM
+
+• 🟢 [Bangalore to Pune night drive: Update on route & road conditions - Team-BHP](https://news.google.com/rss/articles/CBMijgFBVV95cUxNZEp4T3hoVHlYU2hYZ0xWdWhvdkY1UDQ4N1kxVmVsLVB6RXVwSG44bmJLdi1TYnl0cVlZeGpBUGRoZGt6bENxWXE3ako1VkJhN0NfcEFJN3lQWU5FclNJRXhNRWx5aHNTT252SkxCZm9ybDNvb1ItV1d6TmNxMkd5OWdCRmJHQ2tIUUpIbUNB0gGTAUFVX3lxTE5naTNVLU42MGUxUGVuOWRlWnRRQmJZMVhsWDJpaEYtdFBmUGM5SkRka05pelBVOFRfcFVjZEZfRGFTWjZiWC1VamVYTTF4NkU1OVJUVkhwRzVGSld0bzNaZE1RZGFLUVAzVVJDcDF2SjFrOHFWSzQtT0NMcWd1UWtpUEdvZFdldnlPWU1hT2VkVHhFNA?oc=5)
+• 🟢 [Pune Airport News: International Passenger Traffic Plunges 22% in 2026 - Aviation Jeta](https://news.google.com/rss/articles/CBMimgFBVV95cUxQU3AzWWpDTjRPY2VQdVpKdU1zSW1xT2Z3MDJvTTRoSHlyZEoweU5xcFRhRVQ1UkxYelpYa1hMVlhjTkVFR29Qd2ExWVJVVDdGelpmeHlselN4enhJYlN0OGRpYkNTb1lJcDBWODVQTHJnVU05RnU2cmpxMDBibEt6UzVsR2RhMVJTbEJiQVItdFd3WUxmdWlpQWN3?oc=5)
+• 🟢 [Pune airport’s international passenger traffic plunges 22% in 2026. - The Times of India](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPM0g4aElKV1Y1SmIzVUFrb3E4N0kxUEJ1YUVCQ1B6eklVLWxmOTFVbDkzX3Y2V2toRmhkM011b0pELTRnRTktQzZKeC1CMjItMXhTZTVsS3BSSWY5c3pjemQ3NzU3T2Q5WGU0TXY1Um1rbmFsc1VCeEtKVFk3VXpKaUtHYWxiOVZvNU05SGZBeUdkb0xkdkRaSHhOYkJ5a2p5elJFU3Mxd0RXbnZ3VEJiSHg1VEhBR2hYWmdXOWJaYmY3bjYyTzZOZjhiTVBfdTd3VTkw0gHYAUFVX3lxTFBZWjdQU2Q3UWlNajl2bWt4LWFLcXZUM0g1czVQVjdhQnVrTHlBMDN6a1I5RkNnbXVHOWRrVmh0TGFhMS1RQ1ptek9GUVFoWHJpRXNVZGFsMDh3a1Y5WGpMeUhIRlRIYU1WU0JlX24waVhYZURnVGduNXo2OFRlS2hVbm44THpYeW1oZlJsREZRdGcxOHM3bl94WUZHN2FibTNtUXcycXJ3TVEtYXV1cGVxMktGenlxM2ZvMHRGeFhXbkk0QmdrdDd1VjdaOWJrbEg1MnRaNHNWag?oc=5)
+
+🔍 Summary: No major bottlenecks this hour.
+
+🗺️ Live Map: [Baner Traffic Map](https://www.google.com/maps/@18.5590,73.7799,15z/data=!5m1!1e1)
+
+Traffic congestion increases by up to 30% during monsoon season.
