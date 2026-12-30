@@ -7882,3 +7882,16 @@ Traffic congestion increases by up to 30% during monsoon season.
 🗺️ Live Map: [Baner Traffic Map](https://www.google.com/maps/@18.5590,73.7799,15z/data=!5m1!1e1)
 
 Pune traffic is heavily influenced by IT park shift timings.
+
+### 2026-12-30 15:46:49
+🚦 Pune Traffic Updates • 30 Dec 2026 • 03:46 PM
+
+• 🟢 [Bigg Boss 20 winner Yung DSA’s grand welcome triggers traffic chaos in Pune, two ambulances caught in... - Moneycontrol.com](https://news.google.com/rss/articles/CBMihwJBVV95cUxPVHJncFhiTE5INTlfT1h3SGtFcWh2R0tNVEZGaHJRSmNrVGtvSUFLWlNuUTZvRERuTkM3UVZmU3F4aGkxV21fajVaZFdOUURkdXBDQ3ZJWGx5eHRrMUttakNaenJnNlBZRmpWajloMFBUMGJhQmtRbllIX0lZV0hORzVnNjBFdTV6ZjR6MVZ0cEhBR01lTVdDbDdlUjJDdFpEVHkwaHdTRWJSYi1CUGJZdnAyUGNDVUp0dFJwa18yNy1lSnBoeWlGeHNsY0xZQWZTV0ZJMXJ5ckRncV83dmhwM1laZ2lrVFVEd094VnBvVGQzOFFtUHF2aUJfYmZsSnJOb0NpdGtGQdIBjAJBVV95cUxOOGtvMVpVRlhSVGZKVTVaOERzMnRvUFdxQzhuQlBudUdQWEg5V1BJTUlsQWhGdUN2NXhiX09SekVuQXp1OGlSZmJJLU9POGE3MHptTlpVcUlDTDB4XzhndHhWTHY5dEI3MmpOVTR3YmlPVU9zd1dnQ3dJWDk2M0dMcl90LVJxbTdfMXNLbDNEVEs1ZGJHLS1YMVVBSXNzSnVCSV9rejZ5aHJmWkljUC1DeDExVXprOHBuRENsT3FQbHpibGFXcnRlbHEwaEVNSE51bEFXY0hLSUVZTW90NUtHSURaQ05WaTJvektzMjBBU0NxOXliMEpIZ2l4OTdYb0V1V2Y5bXJGMmZZOVh3?oc=5)
+• 🟢 [How Pune’s urban growth, low public transport use, weak enforcement of rules compounded traffic woes - The Indian Express](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcExZdWpYLVBhVXozMzlHbEJrcFhhQm5ySTJjdHd2QktnTkUzaW1Ea1VqRjQ3X3hsWTlMSDNsV3hGVEQ0ZEozRVhocF8tQXlucjRHRDRwR0djdVlKckhFR2RPLXVHVjFPVGdOOHozWWIzS3VfZkNiV0JpdnFWb2l3T3JUZ1RQTXpLa3JjTGs0QkFEcVlQVDNTUmNfM3BTSlVGZDhTdHEwVlRGSVhDbnlkMmJ1MHJHUmRtb2p4cG9LOEJ1THA4aWxibnIzQ0RXSzRM0gHXAUFVX3lxTE1ja1lQVlN1R0F0dXFZUkI3cmVZTXM3a2JyS2h0cEdtMW5zQk9NWTRqZGZKTVRaaEZwVmYydHFCT0NFNDlTdmFFd2tjcmZpZnVaaDJLTUdMYnF5Q0NOSHVRODczNTlhVGYyRDU1d2NEMkIzWVp0WmJValRwRzhBUjRzbnBhQ041Q2ZDTnNsVnZ1cTBjbUI0eGVBc0Q4NXVscjVoMENLQWhNZndtLXR4SWQ2OTNfcHQ0SFFPaWJNdm04VXZ0b29tRG5GTVBxOTBBNGhwN0JYTy1Z?oc=5)
+• 🟢 [Pune airport handles over 1.12 crore passengers in 2026; cargo traffic jumps 39.2 per cent - Mid-Day](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPU2YyaFpOZWhOSzY4bUZ0ckc0TUVhX0Q3THBkV2UwN3BKZmh3Yi1IZ0tJV2xtUzZ0b01qQldlMnZ3Ync0N3RYZG5TTmhSWWRjcWNDTndiRmJVX2VrR2JlaXJYMTl2SjByVWNkSWRBakhzTFItclQ1ekxhUmIwbi02elgyQ2ZrTjFCQnM2U0xhb3BPbVVpOFRVQ01PdXhVZ3J6LUdCY3p2emJRU2dLQngxeGZrZjZzZTNWaXlNVWhkaDJJYy16MVBQYlhPT3VCQkVBWlRJVnpkX1NkNjRFQzdRenlVSQ?oc=5)
+
+🔍 Summary: No major bottlenecks this hour.
+
+🗺️ Live Map: [Baner Traffic Map](https://www.google.com/maps/@18.5590,73.7799,15z/data=!5m1!1e1)
+
+Pune traffic is heavily influenced by IT park shift timings.
