@@ -7895,3 +7895,15 @@ Pune traffic is heavily influenced by IT park shift timings.
 🗺️ Live Map: [Baner Traffic Map](https://www.google.com/maps/@18.5590,73.7799,15z/data=!5m1!1e1)
 
 Pune traffic is heavily influenced by IT park shift timings.
+
+### 2027-01-01 15:36:01
+🚦 Pune Traffic Updates • 01 Jan 2027 • 03:36 PM
+
+• 🟢 [Pune Police Book 160 Drunk Drivers During New Year 2027 - Maharashtra Mirror](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVmI2SndvOTVoV3BKRWZab1ZaWDlqaXZibkx4U2pmSDJzNjhIcXJhRjFyQlNzc1FIQWgwSWY0b3J1cG91OVMzTW50MGJyOU91N1FNaU1fV29SY0dWTlJ2c3RRU3dSSXlDYzZUVXVzVUhhYkFLVFdienA1ZThYT3o5Q2xCYVpWRF84YUNxcHo2c1FuZ0c0YkdqbmxnVHZFTVBmLXp3MGZSU29oQWJCMlF4RWdYcV9rRnRSR0IyUnBXcm5hdk54SnhCOQ?oc=5)
+• 🟢 [Pune traffic police recover Rs 15 crore in pending fines from motorists in December - The Times of India](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTEpfcjNVRDVkLUs3SHhVOWtaYkRSaHROd3NRM1N3UHI1bGpMVFYtWXdpakRxSFFHOEdROU1kU2hucHhTSzFJR2pHd0hMd0gwTkR0aW5ZRHl5M0N2cHYwZjN0Q1RsUDI4dGJWWXo0QXh5Zk9qVmdVLXR2aDJWWlNUZVdVT056VW10U0xBYUlYYmkzd0JCdnhqMVg0UHZIbkZOQ1h2em5EdlVGeWlKVDNwZWh6N0VmNDVuZG5aRFUyM3doeXhmYjFiZmVEdDQyajZNQWNQcmRraEZBb1N1d0J3aGZZc3U5ZV9GQVBR0gHwAUFVX3lxTE8wX1UwMmV0MnUtb1pOX2Vkajg4WjdPZTJycFVHNm95cldBQVdaZnlENFF3WjJCRmNsSEJIbXJkRVktSGthRXhKQ0hlOFdDS1ZwR2pPNzU2b3c3SXpwek9uUjYySmp2SGR0MFdUNENqTU1tUWt0SlNVa1pxdHFQT0JsNFlKTDZDVF9TNHczbVlWdFl1bHhvZlBYYXBrR0U5Xzd6UDBfSGEtdGdoMUd0UkdwdE1TalNyRlNHR2duUHh0WkxpVnBOcmJSSVlxaWZrUDVLZ2NFX2I4YXZVd21Nb0FFd01uLS1td2NTLUtRSlFnZw?oc=5)
+
+🔍 Summary: No major bottlenecks this hour.
+
+🗺️ Live Map: [Baner Traffic Map](https://www.google.com/maps/@18.5590,73.7799,15z/data=!5m1!1e1)
+
+Hinjewadi Phase 1 sees peak congestion between 9 AM and 11 AM on weekdays.
